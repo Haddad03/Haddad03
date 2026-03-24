@@ -1,117 +1,88 @@
-<h1 align="center">Elias Al Haddad</h1>
+# 💻🚀 Elias Al Haddad
+**`Computer Science Student | Backend & Software Development`**
 
-<h3 align="center">
-Computer Science Student @ UQAM  
-Backend Development • Web Development • Software Engineering
-</h3>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Elias--Al--Haddad-0077B5?style=flat-square)](https://www.linkedin.com/in/elias-al-haddad/)
+[![Email](https://img.shields.io/badge/Email-Eliasalhaddad2003@gmail.com-D14836?style=flat-square)](mailto:Eliasalhaddad2003@gmail.com)
+[![Location](https://img.shields.io/badge/Location-Montreal%2C%20Canada-blue?style=flat-square)]()
 
-<p align="center">
-📍 Montreal, Canada  
-🎓 B.Sc. Computer Science — Université du Québec à Montréal  
-🚀 Seeking Software Development Internship — Summer / Fall 2026  
+I am a **Computer Science student at Université du Québec à Montréal (UQAM)** with hands-on experience in software development, databases, and full-stack web applications.  
+I enjoy building reliable backend systems, solving complex problems, and writing clean, tested code.
+
+Currently seeking a **Software Development Internship — Summer / Fall 2026**.
+
+---
+
+### 🚀 Key Impact
+
+- 🎮 **Halma Game:** Implemented the complete game controller in Java with **90%+ unit test coverage**
+- 🌐 **Insurance Web Application:** Built a full-stack web app with validation, error handling, and database persistence
+- 🗄️ **Database System:** Designed PL/SQL procedures, triggers, and functions with testing and security mechanisms
+- ⚙️ **Assembly Project:** Developed an S-expression validator in RISC-V with optimized memory handling
+- 👥 **Team Projects:** Collaborated using Git, Agile workflows, and software engineering best practices
+
+---
+
+### 🧰 Tech Stack
+
+**Languages & Core**
+
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/RISC--V-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+</p>
+
+**Backend & Databases**
+
+<p>
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
+  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/PL%2FSQL-CC2927?style=for-the-badge" />
+</p>
+
+**Tools & Development**
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/JUnit-25A162?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
 </p>
 
 ---
 
-## 👨‍💻 About Me
+### 📊 Performance & Coding Activity
 
-I am a Computer Science student at Université du Québec à Montréal (UQAM) with hands-on experience in software development, databases, and full-stack web applications.
-
-Through academic and personal projects, I have built reliable systems using Java, Python, SQL, and modern web technologies, with a strong focus on backend logic, testing, and software quality.
-
-I am particularly interested in:
-
-- Backend Development
-- Cloud Computing
-- Software Engineering
-- Web Applications
-- System Design
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=dark" />
+  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=dark" />
+</p>
 
 ---
 
-## 🚀 Key Impact
+### 🛠️ Featured Projects
 
-- Implemented a **Halma game controller** in Java with **90%+ test coverage** using JUnit and Maven  
-- Built a **full-stack insurance web application** with validation and persistent storage  
-- Designed a **relational database system** using Oracle and PL/SQL triggers and procedures  
-- Developed a **RISC-V program analyzer** with error handling and memory optimization  
-- Collaborated in team-based software engineering projects using Git and Agile workflows  
+**🎮 Halma Game — Java**
 
----
-
-## 🧰 Tech Stack
-
-### Languages & Core
-
-Java  
-Python  
-C  
-SQL  
-RISC-V Assembly  
-JavaScript  
-
-### Backend & Databases
-
-Flask  
-Oracle  
-MySQL  
-PostgreSQL  
-PL/SQL  
-REST APIs  
-
-### Tools & Development
-
-Git  
-GitHub  
-Maven  
-JUnit  
-VS Code  
-Eclipse  
-
-### Concepts
-
-Object-Oriented Programming  
-Data Structures  
-Algorithms  
-UML  
-Software Testing  
-Software Design  
+- Implemented game controller logic
+- Achieved 90%+ unit test coverage
+- Applied software quality standards
+- Used Maven and JUnit
 
 ---
 
-## 📊 Performance & Coding Activity
+**🌐 Auto Insurance Web Application**
 
-- Actively developing academic and personal software projects  
-- Practicing problem solving and algorithmic thinking  
-- Maintaining consistent GitHub activity  
-
----
-
-## 🛠 Featured Projects
-
-### 🎮 Halma Game — Java
-
-Implemented the game controller logic following software engineering standards.
-
-Technologies:
-
-Java  
-Maven  
-JUnit  
-Checkstyle  
-
-Key Features:
-
-- Controller implementation
-- Unit testing
-- Code quality enforcement
-- Game logic validation
-
----
-
-### 🚗 Auto Insurance Web Application
-
-A full-stack web application allowing users to submit insurance requests.
+- Full-stack web application
+- Client and server validation
+- Error handling
+- Database persistence
 
 Technologies:
 
@@ -119,66 +90,38 @@ Python
 Flask  
 JavaScript  
 HTML / CSS  
-SQLite  
-
-Key Features:
-
-- Client and server validation
-- Error handling
-- Data persistence
-- REST-style architecture
 
 ---
 
-### 🗄 Enrollment Management Database
+**🗄️ Enrollment Management Database**
 
-Designed and implemented a relational database system.
+- Designed relational database schema
+- Implemented stored procedures and triggers
+- Added security and validation logic
 
 Technologies:
 
 Oracle  
 PL/SQL  
 
-Key Features:
-
-- Stored procedures
-- Database triggers
-- Security validation
-- Unit testing
-
 ---
 
-### ⚙️ Program Analysis — RISC-V
+**⚙️ Program Analysis — RISC-V**
 
-Developed a program to validate S-expressions with optimized memory handling.
+- Validated program expressions
+- Implemented error handling
+- Optimized memory usage
 
 Technologies:
 
 RISC-V Assembly  
 
-Key Features:
-
-- Error detection
-- Memory optimization
-- Input validation
-
 ---
 
-## 🎯 Career Goals
+### 🎓 Education
 
-My goal is to become a Software Engineer specializing in:
-
-- Backend Development
-- Cloud Systems
-- Scalable Applications
-- Software Architecture
-
----
-
-## 🎓 Education
-
-**Université du Québec à Montréal (UQAM)**  
-Bachelor’s Degree in Computer Science and Software Engineering  
+**Bachelor’s Degree in Computer Science and Software Engineering**  
+Université du Québec à Montréal (UQAM)  
 2023 — 2027  
 
 Relevant Coursework:
@@ -190,17 +133,7 @@ Relevant Coursework:
 
 ---
 
-## 🌍 Languages
-
-French — Native  
-English — Fluent  
-Arabic — Fluent  
-Spanish — Intermediate  
-
----
-
-## 📫 Contact
-
-Email: Eliasalhaddad2003@gmail.com  
-LinkedIn: https://linkedin.com/in/elias-al-haddad  
-GitHub: https://github.com/Haddad03
+<p align="center">
+  <i>Building reliable software systems and continuously improving as a developer.</i><br>
+  <b>Montreal, Canada</b>
+</p>
