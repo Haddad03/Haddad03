@@ -1,32 +1,24 @@
-# Hi, I'm Elias Al Haddad 👋
+<h1 align="center">Hi 👋, I'm Elias Al Haddad</h1>
 
-🎓 Computer Science (COOP) student at Université du Québec à Montréal (UQAM)  
-💻 Passionate about Backend Development, Cloud, and Building Reliable Software Systems  
-🚀 Currently seeking a Software Development Internship — Summer / Fall 2026  
-
----
-
-## 🧑‍💻 About Me
-
-I'm a second-year Computer Science student with strong interests in backend development, web technologies, and scalable systems.
-
-Through academic and personal projects, I have developed applications using:
-
-- Python
-- Java
-- C / C++
-- SQL
-- JavaScript
-- HTML / CSS
-- Flask
-- REST APIs
-- Git
-
-I enjoy solving complex problems, learning new technologies quickly, and collaborating in team environments.
+<h3 align="center">
+Computer Science Student @ UQAM  
+Backend • Cloud • Web Development
+</h3>
 
 ---
 
-## 🛠 Technical Skills
+## 🚀 About Me
+
+🎓 Computer Science (COOP) student at Université du Québec à Montréal  
+💻 Passionate about backend development and building reliable software systems  
+📍 Based in Montreal, Canada  
+🎯 Currently seeking a Software Development Internship — Summer / Fall 2026  
+
+I enjoy solving real-world problems, learning new technologies quickly, and working in team environments to build scalable applications.
+
+---
+
+## 🧠 Technologies & Tools
 
 ### Languages
 
@@ -52,17 +44,9 @@ Linux
 VS Code  
 Postman  
 
-### Concepts
-
-Data Structures  
-Algorithms  
-Object-Oriented Programming  
-Software Design  
-Testing  
-
 ---
 
-## 📂 Featured Projects
+## 🛠 Featured Projects
 
 ### 🚗 Insurance Web Application
 
@@ -72,9 +56,9 @@ Technologies:
 
 - Python
 - Flask
-- HTML / CSS
-- JavaScript
 - SQLite
+- JavaScript
+- HTML / CSS
 
 Features:
 
@@ -83,8 +67,9 @@ Features:
 - Database integration
 - Dynamic pricing logic
 
-GitHub:
+Repository:
 
+[Insurance App Repository Link]
 
 ---
 
@@ -96,63 +81,65 @@ Technologies:
 
 - Python
 - Flask
-- HTML / CSS
 - JavaScript
+- HTML / CSS
 
 Features:
 
 - Add / edit animals
-- Form validation
-- Backend logic
+- Backend validation
 - Responsive design
 
-GitHub:
+Repository:
 
+[Pet Adoption Repository Link]
 
 ---
 
-### 📦 Data Structures Project — Sorted Array (C++)
+### 📦 Sorted Array Data Structure (C++)
 
-Implemented a dynamic sorted array structure.
+Implemented a dynamic sorted array structure as part of a university data structures course.
 
 Concepts:
 
-- Dynamic memory
-- Sorting logic
+- Dynamic memory management
 - Complexity analysis
 - Operator overloading
+- Data structures
 
 Technologies:
 
 - C++
 
-GitHub:
+Repository:
 
+[Data Structures Repository Link]
 
 ---
 
-## 📈 What I'm Currently Learning
+## 📈 Currently Learning
 
 - Cloud Computing
 - API Design
 - System Design
-- Backend Architecture
+- Software Architecture
 - Cybersecurity fundamentals
 
 ---
 
-## 🎯 Career Goal
+## 🎯 Career Goals
 
 My goal is to become a software engineer specializing in:
 
 - Backend development
 - Cloud systems
-- AI / scalable applications
+- Scalable web applications
+- AI-powered systems
 
 ---
 
 ## 📫 Contact
 
-Email: eliasalhaddad2003@gmail.com 
+Email: eliasalhaddad2003@gmail.com  
 LinkedIn: https://www.linkedin.com/in/elias-al-haddad
 GitHub: https://github.com/Haddad03
